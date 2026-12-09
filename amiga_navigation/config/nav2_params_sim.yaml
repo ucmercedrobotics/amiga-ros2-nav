@@ -5,8 +5,8 @@
 # The footprint/collision-polygon values below start from the actual measured
 # difference between the two URDFs' wheel envelopes (wheel joint xy + wheel
 # radius):
-#   real:  amiga_ros2_description/urdf/amiga_descr.urdf.xacro     -> x=0.570, y=1.09
-#   sim:   amiga_ros2_gazebo/models/amiga_kinova/model.sdf        -> x=0.694, y=1.075
+#   real:  amiga_description/urdf/amiga_descr.urdf.xacro     -> x=0.570, y=1.09
+#   sim:   amiga_gazebo/models/amiga_kinova/model.sdf        -> x=0.694, y=1.075
 #   scale: x *1.218 (+21.8%), y *1.536 (+53.6%) -- the sim chassis is
 #   asymmetrically bigger (much wider wheel track, similar wheelbase), so x
 #   and y are NOT scaled by the same factor.
