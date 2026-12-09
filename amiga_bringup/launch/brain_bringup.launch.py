@@ -9,7 +9,7 @@ import os
 def generate_launch_description():
     # -- Amiga Bridge
     bridge_launch_dir = os.path.join(
-        get_package_share_directory("amiga_ros2_bridge"), "launch"
+        get_package_share_directory("amiga_bridge"), "launch"
     )
     amiga_streams_launch = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
@@ -24,7 +24,7 @@ def generate_launch_description():
 
     # -- Camera
     oakd_launch_dir = os.path.join(
-        get_package_share_directory("amiga_ros2_oakd"), "launch"
+        get_package_share_directory("amiga_oakd"), "launch"
     )
     oakd_launch = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
@@ -34,7 +34,7 @@ def generate_launch_description():
 
     # -- Description
     urdf_launch_dir = os.path.join(
-        get_package_share_directory("amiga_ros2_description"), "launch"
+        get_package_share_directory("amiga_description"), "launch"
     )
     urdf_launch = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(os.path.join(urdf_launch_dir, "urdf.launch.py"))

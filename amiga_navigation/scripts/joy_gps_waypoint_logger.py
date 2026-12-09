@@ -13,7 +13,7 @@ import math
 import yaml
 import os
 
-from amiga_ros2_teleop.controller_utils import (
+from amiga_teleop.controller_utils import (
     load_controller_config,
     ControllerMap,
     ButtonTrigger,
@@ -145,7 +145,7 @@ def main(args=None):
 
     yaml_file_path = "gps_waypoints.yaml"
     controller_config_path = os.path.join(
-        get_package_share_directory("amiga_ros2_teleop"), "config", "ps4.yaml"
+        get_package_share_directory("amiga_teleop"), "config", "ps4.yaml"
     )
     controller_config = load_controller_config(controller_config_path)
 
